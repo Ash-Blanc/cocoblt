@@ -4,6 +4,9 @@
 This is a rough estimator (not exact) for quick exploration. It assumes a decoder-only
 architecture with attention projections and a 2-layer MLP per block.
 """
+import utils.http_session
+import utils.transport
+import utils.session
 import math
 import argparse
 
